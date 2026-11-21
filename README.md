@@ -26,8 +26,8 @@ Project Folder:
 Bike_Sales_Dashboard
 
 # Walmart Sellout Dashboard
--Python
--Tableau
+- Python
+- Tableau
 
 Tableau Public:
 https://public.tableau.com:9443/views/Retailsell-outdashboard-Walmart/About?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link

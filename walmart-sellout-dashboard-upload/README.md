@@ -1,3 +1,5 @@
+Note: `tableau/data/tableau_sales.csv` (72 MB) is not included. Recreate it by downloading the Kaggle data and running `python pipeline/prepare_data.py` followed by `python pipeline/export_tableau.py` (see "Re-running the data pipeline" below). The published Tableau Public dashboard does not need it.
+
 # Retail Sell-Out Dashboard (Tableau): Walmart store and department sales
 
 An end-to-end Tableau project on 421k weekly store-department sales records (45 stores, 81 departments,

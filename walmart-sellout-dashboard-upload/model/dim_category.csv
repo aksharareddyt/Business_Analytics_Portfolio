@@ -1,0 +1,82 @@
+Dept,Category,Category Tier,Sales Rank
+92,Dept 92,A (top 70% of sales),1
+95,Dept 95,A (top 70% of sales),2
+38,Dept 38,A (top 70% of sales),3
+72,Dept 72,A (top 70% of sales),4
+90,Dept 90,A (top 70% of sales),5
+40,Dept 40,A (top 70% of sales),6
+2,Dept 02,A (top 70% of sales),7
+91,Dept 91,A (top 70% of sales),8
+13,Dept 13,A (top 70% of sales),9
+8,Dept 08,A (top 70% of sales),10
+94,Dept 94,A (top 70% of sales),11
+4,Dept 04,A (top 70% of sales),12
+93,Dept 93,A (top 70% of sales),13
+7,Dept 07,A (top 70% of sales),14
+79,Dept 79,A (top 70% of sales),15
+23,Dept 23,A (top 70% of sales),16
+5,Dept 05,A (top 70% of sales),17
+9,Dept 09,A (top 70% of sales),18
+46,Dept 46,A (top 70% of sales),19
+1,Dept 01,A (top 70% of sales),20
+10,Dept 10,A (top 70% of sales),21
+81,Dept 81,B (next 20%),22
+82,Dept 82,B (next 20%),23
+14,Dept 14,B (next 20%),24
+11,Dept 11,B (next 20%),25
+16,Dept 16,B (next 20%),26
+97,Dept 97,B (next 20%),27
+74,Dept 74,B (next 20%),28
+87,Dept 87,B (next 20%),29
+34,Dept 34,B (next 20%),30
+3,Dept 03,B (next 20%),31
+96,Dept 96,B (next 20%),32
+80,Dept 80,B (next 20%),33
+17,Dept 17,B (next 20%),34
+55,Dept 55,B (next 20%),35
+22,Dept 22,B (next 20%),36
+25,Dept 25,B (next 20%),37
+67,Dept 67,B (next 20%),38
+26,Dept 26,C (last 10%),39
+32,Dept 32,C (last 10%),40
+98,Dept 98,C (last 10%),41
+18,Dept 18,C (last 10%),42
+49,Dept 49,C (last 10%),43
+33,Dept 33,C (last 10%),44
+24,Dept 24,C (last 10%),45
+20,Dept 20,C (last 10%),46
+42,Dept 42,C (last 10%),47
+21,Dept 21,C (last 10%),48
+71,Dept 71,C (last 10%),49
+29,Dept 29,C (last 10%),50
+6,Dept 06,C (last 10%),51
+12,Dept 12,C (last 10%),52
+44,Dept 44,C (last 10%),53
+56,Dept 56,C (last 10%),54
+30,Dept 30,C (last 10%),55
+83,Dept 83,C (last 10%),56
+58,Dept 58,C (last 10%),57
+35,Dept 35,C (last 10%),58
+31,Dept 31,C (last 10%),59
+85,Dept 85,C (last 10%),60
+52,Dept 52,C (last 10%),61
+36,Dept 36,C (last 10%),62
+41,Dept 41,C (last 10%),63
+27,Dept 27,C (last 10%),64
+37,Dept 37,C (last 10%),65
+19,Dept 19,C (last 10%),66
+65,Dept 65,C (last 10%),67
+59,Dept 59,C (last 10%),68
+50,Dept 50,C (last 10%),69
+28,Dept 28,C (last 10%),70
+48,Dept 48,C (last 10%),71
+60,Dept 60,C (last 10%),72
+54,Dept 54,C (last 10%),73
+99,Dept 99,C (last 10%),74
+77,Dept 77,C (last 10%),75
+45,Dept 45,C (last 10%),76
+51,Dept 51,C (last 10%),77
+78,Dept 78,C (last 10%),78
+39,Dept 39,C (last 10%),79
+43,Dept 43,C (last 10%),80
+47,Dept 47,C (last 10%),81

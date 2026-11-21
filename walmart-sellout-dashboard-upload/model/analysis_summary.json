@@ -1,0 +1,240 @@
+{
+  "rows": 421570,
+  "weeks": 143,
+  "first_week": "2010-02-05",
+  "last_week": "2012-10-26",
+  "negative_sales_rows": 1285,
+  "sales_by_calendar_year": {
+    "2010": 2288886120,
+    "2011": 2448200007,
+    "2012": 2000132859
+  },
+  "yoy_2011_matched": -0.0026,
+  "yoy_2011_weeks": 48,
+  "yoy_2012_matched": 0.0254,
+  "yoy_2012_weeks": 43,
+  "yoy_by_market": {
+    "2011": {
+      "Market A": 0.0041,
+      "Market B": -0.0192,
+      "Market C": 0.0096
+    },
+    "2012": {
+      "Market A": 0.0219,
+      "Market B": 0.0278,
+      "Market C": 0.0506
+    }
+  },
+  "market": {
+    "Market A": {
+      "sales": 4331014722.8,
+      "stores": 22.0,
+      "share": 0.6428,
+      "sales_per_sqft": 1110.7
+    },
+    "Market B": {
+      "sales": 2000700736.8,
+      "stores": 17.0,
+      "share": 0.297,
+      "sales_per_sqft": 1163.0
+    },
+    "Market C": {
+      "sales": 405503527.5,
+      "stores": 6.0,
+      "share": 0.0602,
+      "sales_per_sqft": 1667.0
+    }
+  },
+  "top10_depts": {
+    "92": 0.0718,
+    "95": 0.0667,
+    "38": 0.0584,
+    "72": 0.0454,
+    "90": 0.0432,
+    "40": 0.0429,
+    "2": 0.0417,
+    "91": 0.0322,
+    "13": 0.0293,
+    "8": 0.0288
+  },
+  "bottom10_depts": {
+    "60": 0.0003,
+    "54": 8e-05,
+    "99": 5e-05,
+    "77": 1e-05,
+    "45": 1e-05,
+    "51": 0.0,
+    "78": 0.0,
+    "39": 0.0,
+    "43": 0.0,
+    "47": -0.0
+  },
+  "top10_share": 0.4603,
+  "depts_for_70pct": 22,
+  "depts_total": 81,
+  "top5_stores": {
+    "20": 0.0447,
+    "4": 0.0445,
+    "14": 0.0429,
+    "13": 0.0425,
+    "2": 0.0409
+  },
+  "bottom5_stores": {
+    "38": 0.0082,
+    "36": 0.0079,
+    "5": 0.0067,
+    "44": 0.0064,
+    "33": 0.0055
+  },
+  "median_normal_week_sales": 46128514,
+  "holiday_week_index_vs_normal": {
+    "Super Bowl 2010": 1.048,
+    "Labor Day 2010": 0.989,
+    "Thanksgiving 2010": 1.427,
+    "Christmas 2010": 0.877,
+    "Super Bowl 2011": 1.026,
+    "Labor Day 2011": 1.014,
+    "Thanksgiving 2011": 1.444,
+    "Christmas 2011": 0.998,
+    "Super Bowl 2012": 1.084,
+    "Labor Day 2012": 1.048
+  },
+  "pre_christmas_week_index": {
+    "2010-12-03": 1.082,
+    "2010-12-10": 1.207,
+    "2010-12-17": 1.34,
+    "2010-12-24": 1.754,
+    "2011-12-02": 1.071,
+    "2011-12-09": 1.204,
+    "2011-12-16": 1.303,
+    "2011-12-23": 1.669
+  },
+  "negative_sales_depts_top": {
+    "47": 254,
+    "18": 180,
+    "54": 146,
+    "19": 87,
+    "94": 77
+  },
+  "negative_sales_total": -88162,
+  "forecast": {
+    "test_weeks": 26,
+    "rows": 74886,
+    "coverage_of_actual": 0.9996,
+    "naive": {
+      "wmape_store_dept_week": 0.107,
+      "bias_total": -0.02,
+      "wmape_store_week": 0.0517,
+      "wmape_total_week": 0.025,
+      "by_market_wmape_store_week": {
+        "Market A": 0.0531,
+        "Market B": 0.0482,
+        "Market C": 0.0545
+      }
+    },
+    "trend": {
+      "wmape_store_dept_week": 0.1023,
+      "bias_total": 0.0173,
+      "wmape_store_week": 0.0426,
+      "wmape_total_week": 0.0231,
+      "by_market_wmape_store_week": {
+        "Market A": 0.0394,
+        "Market B": 0.0502,
+        "Market C": 0.0394
+      }
+    }
+  },
+  "promo": {
+    "tracked_weeks": 51,
+    "share_store_weeks_with_markdown": 1.0,
+    "yoy_by_tercile_non_holiday": {
+      "Low": 0.0273,
+      "Mid": 0.0223,
+      "High": 0.0304
+    },
+    "excess_yoy_by_tercile_non_holiday": {
+      "Low": 0.0285,
+      "Mid": 0.0164,
+      "High": 0.0368
+    },
+    "uplift_high_vs_low_pp_raw": 0.32,
+    "uplift_high_vs_low_pp_store_adjusted": 0.83,
+    "slope_yoy_per_log_intensity": 0.0047,
+    "within_week_correlation": 0.039,
+    "excess_yoy_by_market_tercile": {
+      "Market A": {
+        "Low": 0.0239,
+        "Mid": 0.0138,
+        "High": 0.0109
+      },
+      "Market B": {
+        "Low": 0.0038,
+        "Mid": 0.0195,
+        "High": 0.0489
+      },
+      "Market C": {
+        "Low": 0.0484,
+        "Mid": 0.0317,
+        "High": 0.0615
+      }
+    },
+    "within_week_corr_by_markdown_type": {
+      "MarkDown1": -0.041,
+      "MarkDown2": -0.069,
+      "MarkDown3": -0.022,
+      "MarkDown4": -0.04,
+      "MarkDown5": -0.034
+    }
+  },
+  "dept_growth_2012_top": {
+    "92": 0.531,
+    "87": 0.214,
+    "40": 0.202,
+    "9": 0.143,
+    "95": 0.139
+  },
+  "dept_growth_2012_bottom": {
+    "72": -0.096,
+    "55": -0.094,
+    "5": -0.07,
+    "6": -0.066,
+    "31": -0.018
+  },
+  "dept_yoy_2012": {
+    "92": 0.0732,
+    "87": 0.1668,
+    "40": 0.0461,
+    "9": 0.0744,
+    "95": 0.0201,
+    "72": -0.0228,
+    "55": -0.1246,
+    "5": -0.0392,
+    "6": -0.1776,
+    "31": -0.0832
+  },
+  "q4_share_2010": 0.2148,
+  "q4_share_2011": 0.2035,
+  "store_yoy_2012_top3": {
+    "38": 0.1433,
+    "44": 0.115,
+    "39": 0.1086
+  },
+  "store_yoy_2012_bottom3": {
+    "36": -0.175,
+    "14": -0.0857,
+    "21": -0.0506
+  },
+  "stores_declining_2012": 8,
+  "forecast_store_best3": {
+    "34": 0.0228,
+    "6": 0.024,
+    "37": 0.0243
+  },
+  "forecast_store_worst3": {
+    "14": 0.1465,
+    "16": 0.0796,
+    "7": 0.0763
+  },
+  "yoy_2011_unmatched": -0.0019,
+  "yoy_2012_unmatched": 0.0257
+}
